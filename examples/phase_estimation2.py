@@ -27,5 +27,9 @@ logicQuBit.CU1(1, 5, 8*phase) # cU^8
 
 iqft(logicQuBit, n)
 
-logicQuBit.Measure([1,2,3,4])
-logicQuBit.Plot()
+logicQuBit.SWAP(1, 4)
+logicQuBit.SWAP(2, 3)
+
+res = logicQuBit.measure([1,2,3,4])
+print(res)
+logicQuBit.plot()

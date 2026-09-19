@@ -39,164 +39,164 @@ class LogicQuBit(Qubits, Gates, Circuit):
     # input parameters: target
     # .......................................
     def X(self, target):
-        self.addOp("X", self.qubitsToList([target]))
+        self.addOperation("X", self.qubitsToList([target]))
         operator = super().X(target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def Y(self, target):
-        self.addOp("Y", self.qubitsToList([target]))
+        self.addOperation("Y", self.qubitsToList([target]))
         operator = super().Y(target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def Z(self, target):
-        self.addOp("Z", self.qubitsToList([target]))
+        self.addOperation("Z", self.qubitsToList([target]))
         operator = super().Z(target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def V(self, target):
-        self.addOp("V", self.qubitsToList([target]))
+        self.addOperation("V", self.qubitsToList([target]))
         operator = super().V(target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def S(self, target):
-        self.addOp("S", self.qubitsToList([target]))
+        self.addOperation("S", self.qubitsToList([target]))
         operator = super().S(target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def T(self, target):
-        self.addOp("T", self.qubitsToList([target]))
+        self.addOperation("T", self.qubitsToList([target]))
         operator = super().T(target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def H(self, target):
-        self.addOp("H", self.qubitsToList([target]))
+        self.addOperation("H", self.qubitsToList([target]))
         operator = super().H(target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def U(self, target, *argv):
-        self.addOp("U", self.qubitsToList([target, argv]))
+        self.addOperation("U", self.qubitsToList([target, argv]))
         operator = super().U(target, argv)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def U3(self, target, theta, phi, _lambda):
-        self.addOp("U3", self.qubitsToList([target, theta, phi, _lambda]))
+        self.addOperation("U3", self.qubitsToList([target, theta, phi, _lambda]))
         operator = super().U3(target, theta, phi, _lambda)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def U2(self, target, phi, _lambda):
-        self.addOp("U2", self.qubitsToList([target, phi, _lambda]))
+        self.addOperation("U2", self.qubitsToList([target, phi, _lambda]))
         operator = super().U2(target, phi, _lambda)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def U1(self, target, _lambda):
-        self.addOp("U1", self.qubitsToList([target, _lambda]))
+        self.addOperation("U1", self.qubitsToList([target, _lambda]))
         operator = super().U1(target, _lambda)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def RX(self, target, theta):
-        self.addOp("RX", self.qubitsToList([target, theta]))
+        self.addOperation("RX", self.qubitsToList([target, theta]))
         operator = super().RX(target, theta)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def RY(self, target, theta):
-        self.addOp("RY", self.qubitsToList([target, theta]))
+        self.addOperation("RY", self.qubitsToList([target, theta]))
         operator = super().RY(target, theta)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def RZ(self, target, phi):
-        self.addOp("RZ", self.qubitsToList([target, phi]))
+        self.addOperation("RZ", self.qubitsToList([target, phi]))
         operator = super().RZ(target, phi)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     # Two qubit gates
     # input parameters: control and target
     # .......................................
     def CH(self, control, target):
-        self.addOp("CH", self.qubitsToList([control, target]))
+        self.addOperation("CH", self.qubitsToList([control, target]))
         operator = super().CH(control, target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CX(self, control, target):
-        self.addOp("CX", self.qubitsToList([control, target]))
+        self.addOperation("CX", self.qubitsToList([control, target]))
         operator = super().CX(control, target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CNOT(self, control, target):
         self.CX(control, target)
 
     def CY(self, control, target):
-        self.addOp("CY", self.qubitsToList([control, target]))
+        self.addOperation("CY", self.qubitsToList([control, target]))
         operator = super().CY(control, target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CZ(self, control, target):
-        self.addOp("CZ", self.qubitsToList([control, target]))
+        self.addOperation("CZ", self.qubitsToList([control, target]))
         operator = super().CZ(control, target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CRX(self, control, target, theta):
-        self.addOp("CRX", self.qubitsToList([control, target, theta]))
+        self.addOperation("CRX", self.qubitsToList([control, target, theta]))
         operator = super().CRX(control, target, theta)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CRY(self, control, target, theta):
-        self.addOp("CRY", self.qubitsToList([control, target, theta]))
+        self.addOperation("CRY", self.qubitsToList([control, target, theta]))
         operator = super().CRY(control, target, theta)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CRZ(self, control, target, phi):
-        self.addOp("CRZ", self.qubitsToList([control, target, phi]))
+        self.addOperation("CRZ", self.qubitsToList([control, target, phi]))
         operator = super().CRZ(control, target, phi)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CU(self, control, target, *argv):
-        self.addOp("CU", self.qubitsToList([control, target]))
+        self.addOperation("CU", self.qubitsToList([control, target]))
         operator = super().CU(control, target, argv)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CU3(self, control, target, theta, phi, _lambda):
-        self.addOp("CU3", self.qubitsToList([control, target, theta, phi, _lambda]))
+        self.addOperation("CU3", self.qubitsToList([control, target, theta, phi, _lambda]))
         operator = super().CU3(control, target, theta, phi, _lambda)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CU2(self, control, target, phi, _lambda):
-        self.addOp("CU2", self.qubitsToList([control, target, phi, _lambda]))
+        self.addOperation("CU2", self.qubitsToList([control, target, phi, _lambda]))
         operator = super().CU2(control, target, phi, _lambda)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def CU1(self, control, target, _lambda):
-        self.addOp("CU1", self.qubitsToList([control, target, _lambda]))
+        self.addOperation("CU1", self.qubitsToList([control, target, _lambda]))
         operator = super().CU1(control, target, _lambda)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     # Three qubit gates
     # input parameters: control1, control2, and target
     # .......................................
     def CCX(self, control1, control2, target):
-        self.addOp("CCX", self.qubitsToList([control1, control2, target]))
+        self.addOperation("CCX", self.qubitsToList([control1, control2, target]))
         operator = super().CCX(control1, control2, target)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def Toffoli(self, control1, control2, target):
         self.CCX(control1, control2, target)
 
     def SWAP(self, target1, target2):
-        self.addOp("SWAP", self.qubitsToList([target1, target2]))
+        self.addOperation("SWAP", self.qubitsToList([target1, target2]))
         operator = super().SWAP(target1, target2)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     def Fredkin(self, control, target1, target2):
-        self.addOp("Fredkin", self.qubitsToList([control, target1, target2]))
+        self.addOperation("Fredkin", self.qubitsToList([control, target1, target2]))
         operator = super().Fredkin(control, target1, target2)
-        self.setOperation(operator)
+        self.applyOperator(operator)
 
     # adds oracle through Zhegalkin polynomials
     def addOracle(self, oracle):
         targets, input_qubits, truth_table = oracle.get()
-        poly = Zhegalkin_Poly()
+        poly = ZhegalkinPoly()
         for bits in truth_table:
             poly.addTable(bits)
-        result = poly.Compute()
+        result = poly.compute()
         for target, p in enumerate(result):
             for i, value in reversed(list(enumerate(p))):
                 if(value==1):
@@ -218,18 +218,18 @@ class LogicQuBit(Qubits, Gates, Circuit):
                         self.X(targets[target])
 
     # calculate the density matrix
-    def DensityMatrix(self):
+    def densityMatrix(self):
         density_m = self.getPsi() * self.getPsiAdjoint()
         return density_m
 
     # purity of state
-    def Pure(self):
-        density_m = self.DensityMatrix()
+    def getPurity(self):
+        density_m = self.densityMatrix()
         pure = (density_m*density_m).trace()
         return pure
 
     # choose a state among many others
-    def get_shot(self, measured, shots):
+    def sampleMeasurementOutcomes(self, measured, shots):
         max_set = shots*100
         if not self.getIsNumeric():
             list_all = [int(value * max_set) * [i] for i, value in enumerate(measured)]
@@ -242,16 +242,16 @@ class LogicQuBit(Qubits, Gates, Circuit):
         return values
 
     # measure only one qubit
-    def Measure_One(self, target, shots=1):
-        self.addOp("Measure", self.qubitsToList([target]))
-        density_m = self.DensityMatrix()
+    def measureOne(self, target, shots=1):
+        self.addOperation("Measure", self.qubitsToList([target]))
+        density_m = self.densityMatrix()
         list = self.getOrdListSimpleGate(target, super().P0())
         P0 = self.kronProduct(list)
         list = self.getOrdListSimpleGate(target, super().P1())
         P1 = self.kronProduct(list)
         measure_0 = (density_m*P0).trace().get()  # expected value for 0
         measure_1 = (density_m*P1).trace().get()  # expected value for 1
-        value = self.get_shot([measure_0, measure_1], shots)  # measure values without averaging
+        value = self.sampleMeasurementOutcomes([measure_0, measure_1], shots)  # measure values without averaging
         if(value[0] == 0):
             new_state = self.product(P0, self.getPsi())/sqrt(measure_0)  # collapse of the state after the measure
         else:
@@ -260,13 +260,13 @@ class LogicQuBit(Qubits, Gates, Circuit):
         return value
 
     # measure a list of qubits
-    def Measure(self, target, fisrt_msb = False):  # ex: measure 3 qubits of 5: 2,1,4 of state "010" -> M010 = |1><1| x |0><0| x 1 x |0><0| x 1
-        target = self.qubitsToList(target)
-        if(fisrt_msb):  # if fisrt_msb=True -> the first on the list will be the most significant
+    def measure(self, target):  # ex: measure 3 qubits of 5: 2,1,4 of state "010" -> M010 = |1><1| x |0><0| x 1 x |0><0| x 1
+        target = sorted(self.qubitsToList(target))
+        if(self.isFirstLeft()):
             target.reverse()
         self.setMeasuredQubits(target)
-        self.addOp("Measure", target)
-        density_m = self.DensityMatrix()
+        self.addOperation("Measure", target)
+        density_m = self.densityMatrix()
         size_p = len(target)  # number of qubits to be measured
         size = 2 ** size_p  # number of possible states
         result = []
@@ -287,7 +287,7 @@ class LogicQuBit(Qubits, Gates, Circuit):
         return result
 
     # plot state probability distribution
-    def Plot(self, big_endian=False):
+    def plot(self, big_endian=False):
         size_p = len(self.getMeasuredQubits())  # number of bits measured
         if(size_p > 0):
             size = 2 ** size_p
@@ -305,10 +305,10 @@ class LogicQuBit(Qubits, Gates, Circuit):
             print("No qubit measured!")
 
     # plot the density matrix
-    def PlotDensityMatrix(self, imaginary=False, decimal=False):
+    def plotDensityMatrix(self, imaginary=False, decimal=False):
         size_p = self.getNumberOfQubits()  # number of qubits
         mRho = [[0]*2**size_p for i in range(2**size_p)]
-        rho = self.DensityMatrix().get()
+        rho = self.densityMatrix().get()
         for id1 in range(2**size_p):
             for id2 in range(2**size_p):
                 if self.getIsNumeric():
@@ -357,3 +357,27 @@ class LogicQuBit(Qubits, Gates, Circuit):
         colors = cm.rainbow(values)
         ax1.bar3d(xpos_mesh.ravel(), ypos_mesh.ravel(), dz * 0, dx, dy, dz, color=colors)
         plt.show()
+
+    def DensityMatrix(self):
+        """Deprecated: use densityMatrix instead."""
+        return self.densityMatrix()
+
+    def Pure(self):
+        """Deprecated: use getPurity instead."""
+        return self.getPurity()
+
+    def Measure_One(self, target, shots=1):
+        """Deprecated: use measureOne instead."""
+        return self.measureOne(target, shots)
+
+    def Measure(self, target):
+        """Deprecated: use measure instead."""
+        return self.measure(target)
+
+    def Plot(self, big_endian=False):
+        """Deprecated: use plot instead."""
+        return self.plot(big_endian)
+
+    def PlotDensityMatrix(self, imaginary=False, decimal=False):
+        """Deprecated: use plotDensityMatrix instead."""
+        return self.plotDensityMatrix(imaginary, decimal)

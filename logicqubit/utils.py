@@ -19,11 +19,11 @@ class Utils:
     @staticmethod
     def texfix(value, number, left=False):
         tex = sp.latex(value).replace(r' \cdot ', '')
-        tex = Utils.textSymbolfix(tex, number, left)
+        tex = Utils.formatSymbolNames(tex, number, left)
         return tex
 
     @staticmethod
-    def textSymbolfix(value, number, left=False):
+    def formatSymbolNames(value, number, left=False):
         text = value
         for i in range(1, number+1):
             if(left):
@@ -43,17 +43,27 @@ class Utils:
         return tex
 
     @staticmethod
-    def BinList(n):
+    def binList(n):
         blist = []
         for i in iter(range(2 ** n)):
             b = bin(i)[2:].zfill(n)  # value in binary, ex: i=1, n=4 -> '0001'
             blist.append(b)
-        return Utils.Text2List(blist)
+        return Utils.text2List(blist)
 
     @staticmethod
-    def Text2List(table):
+    def text2List(table):
         list = [int(i, base=2) for i in table]
         size = len(table[0])
         tmp = sorted(list, key=int, reverse=False)  # values in ascending order
         result = [[int(bin(j)[2:].zfill(size)[i]) for i in range(size)] for j in tmp]
         return result
+
+    @staticmethod
+    def BinList(n):
+        """Deprecated: use binList instead."""
+        return Utils.binList(n)
+
+    @staticmethod
+    def Text2List(table):
+        """Deprecated: use text2List instead."""
+        return Utils.text2List(table)

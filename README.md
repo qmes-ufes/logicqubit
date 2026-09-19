@@ -210,11 +210,7 @@ logic.CZ(q1, q2)  # same operation style, but via the circuit object
 probs = logic.Measure([q1, q2, q3])
 ```
 
-If you want the first qubit in your list to be interpreted as the **most significant bit**, use:
-
-```python
-probs = logic.Measure([q1, q2, q3], fisrt_msb=True)
-```
+The chosen qubits are sorted by ID, regardless of the supplied list order.
 
 ## Measure one shot on a qubit
 

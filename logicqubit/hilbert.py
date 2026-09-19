@@ -39,7 +39,7 @@ class Hilbert():
         return result
 
     @staticmethod
-    def getState():  # get state of all qubits
+    def createInitialState():  # get state of all qubits
         if Hilbert.getIsNumeric():
             state = Hilbert.kronProduct([Hilbert.ket(0) for i in range(Hilbert.getNumberOfQubits())])
         else:

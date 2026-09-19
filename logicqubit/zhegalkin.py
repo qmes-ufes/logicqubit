@@ -10,7 +10,7 @@ from sympy.physics.quantum import TensorProduct
 from IPython.display import display, Math, Latex
 
 # Zhegalkin polynomial
-class Zhegalkin_Poly:
+class ZhegalkinPoly:
     def __init__(self):
         self.truth_table = []
         self.e = []
@@ -33,17 +33,17 @@ class Zhegalkin_Poly:
     def addTable(self, table):
         self.truth_table.append(table)
 
-    def SumPoly(self, poly1, poly2):
+    def sumPoly(self, poly1, poly2):
         poly = [0] * len(poly1)
         for i in range(len(poly)):
             poly[i] = int(poly1[i]) ^ int(poly2[i])  # p_ij * p_kl
         return poly
 
-    def Compute(self):
+    def compute(self):
         for i in range(len(self.truth_table)):
             self.elist.append([])
             self.plist.append([])
-            for value in Utils.Text2List(self.truth_table[i]):
+            for value in Utils.text2List(self.truth_table[i]):
                 t_elist = []
                 t_plist = []
                 for j in value:
@@ -55,15 +55,15 @@ class Zhegalkin_Poly:
         for i in range(len(self.truth_table)):
             _poly = self.plist[i][0]
             for poly in self.plist[i][1:]:
-                _poly = self.SumPoly(_poly, poly)
+                _poly = self.sumPoly(_poly, poly)
             self.simplified_plist.append(_poly)
         return self.simplified_plist
 
-    def ShowPolynomial(self, short = True):
+    def showPolynomial(self, short = True):
         poly = []
         x = ["x_"+str(i+1) for i in range(len(self.truth_table[0][0]))]
         size_p = len(x)
-        binlist = Utils.BinList(len(x))
+        binlist = Utils.binList(len(x))
         for p in self.simplified_plist:
             terms = ''
             for i in range(2**size_p):  # todos estados possíveis
@@ -83,3 +83,19 @@ class Zhegalkin_Poly:
             poly.append(terms)
             display(Math(terms))
         #expand = sp.expand((1 + x1) * (1 + x2))
+
+    def SumPoly(self, poly1, poly2):
+        """Deprecated: use sumPoly instead."""
+        return self.sumPoly(poly1, poly2)
+
+    def Compute(self):
+        """Deprecated: use compute instead."""
+        return self.compute()
+
+    def ShowPolynomial(self, short = True):
+        """Deprecated: use showPolynomial instead."""
+        return self.showPolynomial(short)
+
+
+class Zhegalkin_Poly(ZhegalkinPoly):
+    """Deprecated: use ZhegalkinPoly instead."""

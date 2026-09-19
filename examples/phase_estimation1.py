@@ -26,5 +26,5 @@ logicQuBit.U1(1, 8*phase)
 
 iqft(logicQuBit, n)
 
-logicQuBit.Measure([1,2,3,4])
-logicQuBit.Plot()
+logicQuBit.measure([1,2,3,4])
+logicQuBit.plot()

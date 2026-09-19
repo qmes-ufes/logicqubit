@@ -5,7 +5,7 @@ from logicqubit.synthesis import *
 
 A = Matrix([[15, 9, 5, -3],[9, 15, 3, -5],[5, 3, 15, -9],[-3, -5, -9, 15]])*(1/4)
 dep = PauliDecomposition(A)
-print(dep.get_a())
+print(dep.getCoefficients())
 
 ket0 = Hilbert.ket(0)
 ket1 = Hilbert.ket(1)

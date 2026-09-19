@@ -10,17 +10,17 @@ q1 = Qubit()
 q2 = Qubit()
 #q3 = Qubit()
 
-logicQuBit.PrintState(True)
+logicQuBit.printState(True)
 
 q1.X()
 
-logicQuBit.PrintState(True)
+logicQuBit.printState(True)
 
 q1.setSymbolValues(1, 0)
 q2.setSymbolValues(1, 0)
 #q3.setSymbolValues(1, 0)
 
-logicQuBit.PrintState(True)
+logicQuBit.printState(True)
 
-logicQuBit.Measure([q1, q2])
-logicQuBit.Plot()
+logicQuBit.measure([q1, q2])
+logicQuBit.plot()

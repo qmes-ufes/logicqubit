@@ -9,7 +9,7 @@ a = Qubit()
 b = Qubit()
 
 a.H()
-a.PrintLastOperator()
+a.printLastOperator()
 b.CNOT(a)
 
 #logicQuBit.H(a)
@@ -18,13 +18,13 @@ b.CNOT(a)
 print(a.getName())
 print(b.getName())
 
-logicQuBit.setSymbolValuesForAll(1,0)
+logicQuBit.setAllQubitSymbolValues(1,0)
 
-print(logicQuBit.DensityMatrix())
-print(logicQuBit.Pure())
+print(logicQuBit.densityMatrix())
+print(logicQuBit.getPurity())
 
-logicQuBit.PlotDensityMatrix()
+logicQuBit.plotDensityMatrix()
 
-logicQuBit.Measure([a, b])
-logicQuBit.PrintOperations()
-logicQuBit.Plot()
+logicQuBit.measure([a, b])
+logicQuBit.printOperations()
+logicQuBit.plot()

@@ -14,5 +14,5 @@ logicQuBit.CX(1,2) # |00> -|01> - |10> +|11>
 logicQuBit.H(1)
 logicQuBit.H(2)
 
-logicQuBit.Measure([1,2])
-logicQuBit.Plot()
+logicQuBit.measure([1,2])
+logicQuBit.plot()
